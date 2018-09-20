@@ -6,6 +6,7 @@ Basic Environment:
 * Iis websites;
 * Iis protocols;
 * Application pools;
+* Npm Version
 
 MSMQ
 * Service is running;
