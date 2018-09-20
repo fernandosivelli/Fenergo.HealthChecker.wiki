@@ -1,6 +1,3 @@
-Welcome to the Fenergo.HealthChecker wiki!
-
-Features:
 Basic Environment:
 * Environment Variable;
 * Sql Server Service is running;
