@@ -1,1 +1,1 @@
-![Diagram](https://imgur.com/a/LZVZWLl)
+![Diagram](https://github.com/fernandosivelli/Fenergo.HealthChecker/blob/master/Fenergo.HealthChecker/Content/Img/Architecture.PNG)
